@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 220" width="1080" height="220">
+<title>Git workflow</title>
+<rect width="1080" height="220" rx="18" fill="#0b172b"/>
+<g fill="none" stroke="#c4a0ff" stroke-width="1.6">
+<path opacity="0.22" d="M640 245 C800 240 835 -140 1076 35"/>
+<path opacity="0.25" d="M640 242 C800 229 835 -126 1076 41"/>
+<path opacity="0.27" d="M640 239 C800 218 835 -112 1076 47"/>
+<path opacity="0.30" d="M640 236 C800 207 835 -98 1076 53"/>
+<path opacity="0.32" d="M640 233 C800 196 835 -84 1076 59"/>
+<path opacity="0.35" d="M640 230 C800 185 835 -70 1076 65"/>
+<path opacity="0.38" d="M640 227 C800 174 835 -56 1076 71"/>
+<path opacity="0.40" d="M640 224 C800 163 835 -42 1076 77"/>
+<path opacity="0.43" d="M640 221 C800 152 835 -28 1076 83"/>
+<path opacity="0.45" d="M640 218 C800 141 835 -14 1076 89"/>
+<path opacity="0.48" d="M640 215 C800 130 835 0 1076 95"/>
+<path opacity="0.51" d="M640 212 C800 119 835 14 1076 101"/>
+<path opacity="0.53" d="M640 209 C800 108 835 28 1076 107"/>
+<path opacity="0.56" d="M640 206 C800 97 835 42 1076 113"/>
+<path opacity="0.58" d="M640 203 C800 86 835 56 1076 119"/>
+<path opacity="0.61" d="M640 200 C800 75 835 70 1076 125"/>
+<path opacity="0.64" d="M640 197 C800 64 835 84 1076 131"/>
+<path opacity="0.66" d="M640 194 C800 53 835 98 1076 137"/>
+<path opacity="0.69" d="M640 191 C800 42 835 112 1076 143"/>
+<path opacity="0.71" d="M640 188 C800 31 835 126 1076 149"/>
+<path opacity="0.74" d="M640 185 C800 20 835 140 1076 155"/>
+<path opacity="0.77" d="M640 182 C800 9 835 154 1076 161"/>
+<path opacity="0.79" d="M640 179 C800 -2 835 168 1076 167"/>
+<path opacity="0.82" d="M640 176 C800 -13 835 182 1076 173"/>
+<path opacity="0.84" d="M640 173 C800 -24 835 196 1076 179"/>
+<path opacity="0.87" d="M640 170 C800 -35 835 210 1076 185"/>
+</g>
+<g font-family="Arial, sans-serif" font-weight="bold">
+<text x="50" y="58" fill="#c4a0ff" font-size="19" letter-spacing="4">VERSION CONTROL</text>
+<text x="47" y="133" fill="#f3f8ff" font-size="58">Git workflow</text>
+<path stroke="#c4a0ff" stroke-width="5" d="M50 173h48"/>
+<text x="117" y="180" fill="#bdcce2" font-size="21">Branches  /  Pull requests</text>
+</g></svg>
